@@ -1,0 +1,4 @@
+scrape_configs:
+  - job_name: 'router_exporter'
+    static_configs:
+      - targets: ['router-exporter:8000']
